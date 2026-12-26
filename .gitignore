@@ -1,5 +1,4 @@
-\
-        *.exe
-        *.o
-        TaskScheduler
-        tasks.txt
+*.exe
+*.o
+TaskScheduler
+tasks.txt
