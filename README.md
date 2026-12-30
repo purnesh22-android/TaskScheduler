@@ -1,6 +1,6 @@
 # 🗓️ TaskScheduler (C++)
 
-[![Build](https://github.com/purnesh22-android/TaskScheduler/actions/workflows/build.yml/badge.svg)](https://github.com/purnesh22-android/TaskScheduler/actions/workflows/build.yml)
+[![Build](https://github.com/Unmatched-codevibe/TaskScheduler/actions/workflows/build.yml/badge.svg)](https://github.com/Unmatched-codevibe/TaskScheduler/actions/workflows/build.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
